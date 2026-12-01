@@ -20,6 +20,8 @@ lingam
 # APIs & UI
 gradio
 openai
+google-genai
+groq
 
 # Utilities
 Pillow
@@ -27,6 +29,8 @@ ipython
 ipykernel
 gspread-dataframe
 xlsxwriter
+colorama
+pytrends
 
 # Custom Repositories
 git+https://github.com/google/matched_markets.git
